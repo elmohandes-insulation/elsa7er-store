@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#F2EDE4"/><stop offset="1" stop-color="#E6DCCC"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.8"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter>
+    
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#spot)"/>
+  <ellipse cx="400" cy="662" rx="180" ry="24" fill="#101B2B" opacity="0.13" filter="url(#soft)"/>
+  
+  <g>
+    <rect x="356" y="286" width="88" height="58" rx="12" fill="#14243A"/>
+    <rect x="356" y="286" width="26" height="58" rx="12" fill="#FFFFFF" opacity="0.16"/>
+    <rect x="372" y="342" width="56" height="40" fill="#C9B08A"/>
+    <rect x="312" y="378" width="176" height="250" rx="20" fill="#EADCC4"/>
+    <rect x="312" y="500" width="176" height="128" rx="20" fill="#C9A227" opacity="0.75"/>
+    <rect x="312" y="378" width="46" height="250" rx="20" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="348" y="444" width="104" height="98" rx="10" fill="#FFFFFF" opacity="0.96"/>
+    <text x="400" y="492" text-anchor="middle" font-family="Cairo, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#14243A">صقر</text>
+    <rect x="368" y="508" width="64" height="6" rx="3" fill="#C9A227"/>
+    <rect x="376" y="522" width="48" height="5" rx="2.5" fill="#8A93A0"/>
+  </g>
+</svg>
