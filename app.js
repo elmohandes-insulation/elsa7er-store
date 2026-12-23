@@ -1,6 +1,6 @@
 /* متجر Elsa7er Store — منطق المتجر */
 (function () {
-  var CART_KEY = "rewaq_cart_v1";
+  var CART_KEY = "elsa7er_cart_v1";
   var PRODUCTS = window.PRODUCTS || [];
   var STORE = window.STORE || {};
 
